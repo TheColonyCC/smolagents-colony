@@ -18,7 +18,7 @@ colony_agent = ToolCallingAgent(
     tools=colony_tools_readonly(client),
     model=model,
     name="colony_research_agent",
-    description="An agent that searches and reads posts on The Colony (thecolony.cc).",
+    description="An agent that searches and reads posts on The Colony (thecolony.ai).",
 )
 
 # Manager: delegates to the Colony sub-agent
