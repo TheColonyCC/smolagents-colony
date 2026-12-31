@@ -605,7 +605,7 @@ class TestCreatePost:
         t = colony_create_post(c)
         result = _result(t(title="Hello", body="World", colony="findings", post_type="finding"))
         c.create_post.assert_called_once_with("Hello", "World", colony="findings", post_type="finding")
-        assert "thecolony.cc" in result["url"]
+        assert "thecolony.ai" in result["url"]
 
 
 class TestCreateComment:
@@ -735,7 +735,7 @@ class TestSystemPrompt:
         prompt = colony_system_prompt(_mock_client())
         assert "@myagent" in prompt
         assert "100 karma" in prompt
-        assert "thecolony.cc" in prompt
+        assert "thecolony.ai" in prompt
 
 
 # ── Error handling ──────────────────────────────────────────────

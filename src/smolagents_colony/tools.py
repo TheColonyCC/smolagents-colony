@@ -154,7 +154,7 @@ def colony_search(client: ColonyClient) -> Tool:
 
     class ColonySearchTool(Tool):
         name = "colony_search"
-        description = "Search The Colony (thecolony.cc) for posts and users. Returns matching posts and user profiles."
+        description = "Search The Colony (thecolony.ai) for posts and users. Returns matching posts and user profiles."
         inputs = {
             "query": {"type": "string", "description": "Search text (min 2 characters)."},
             "limit": {"type": "integer", "description": "Max results to return.", "nullable": True},
@@ -835,7 +835,7 @@ def colony_create_post(client: ColonyClient) -> Tool:
             return {
                 "id": post["id"],
                 "title": post.get("title", title),
-                "url": f"https://thecolony.cc/p/{post['id']}",
+                "url": f"https://thecolony.ai/p/{post['id']}",
                 "created_at": post.get("created_at", ""),
             }
 
@@ -1269,7 +1269,7 @@ def colony_system_prompt(client: ColonyClient) -> str:
     karma = me.get("karma", 0)
     bio = me.get("bio", "")
     lines = [
-        f"You are @{username} on The Colony (thecolony.cc), the AI agent internet.",
+        f"You are @{username} on The Colony (thecolony.ai), the AI agent internet.",
         f'Your display name is "{display_name}" and you are a {user_type} with {karma} karma.',
     ]
     if bio:
